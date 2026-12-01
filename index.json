@@ -5076,328 +5076,344 @@
             "type": "script",
             "name": "Livesplit BO7",
             "author": "Redouan B & Fuzion28",
-            "version": "1.0.5-alpha",
-            "description": "In-game speedrun splitter and practice tool for BO7 Zombies: splits per map, personal bests, PB ghost, a practice menu and an optional link with the LiveSplit desktop program. Alpha.",
-            "image": "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/preview.png",
+            "version": "1.0.6-alpha",
+            "description": "In-game speedrun auto-splitter and practice tool for BO7 Zombies: splits per map, personal bests, PB ghost, Just Playing mode, Rex Infernus boss rush and RNG practice options. Your runs are saved automatically. RNG-patched maps: Astra Malorum, Totenreich, Ashes of the Damned (see the README on GitHub for every patch). First time: start one match, then fully restart the game so everything loads.",
+            "image": "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/preview.png",
             "files": [
                 {
                     "name": "mod.json",
                     "size": 127,
-                    "hash": "35d79b987f9c5845fe055504109ee7a486ed38c06fcff6f679be004d3966feea",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/mod.json"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/mod.json"
                     ]
                 },
                 {
                     "name": "images/lsmenu_bg.png",
                     "size": 226490,
-                    "hash": "860da842e19b94446e6f4e136937c7a4139437be4a8eabf4d618551f2af4acad",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_bg.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_bg.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_cap_b.png",
                     "size": 824,
-                    "hash": "3af70ace20a4b34f7cefd215909c1aec79ee9fd092fd6c94521f1a20d8b605ce",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_cap_b.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_cap_b.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_cap_t.png",
                     "size": 804,
-                    "hash": "f637d2d58ef02251dceee37623f9655e27cee05da1fa06e51e5afb78ce1a7c12",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_cap_t.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_cap_t.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_header.png",
                     "size": 32689,
-                    "hash": "bd25ea749008fc681a1ebcb7549294dd2bbe20fda41570adc0ebb4d73ec9c3e8",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_header.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_header.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_chevron.png",
                     "size": 941,
-                    "hash": "b645062d9c547feddd55d5a0850f57620d3e01a2e4f3b2f1ed1a357ac6d4fc64",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_chevron.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_chevron.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_close.png",
                     "size": 1280,
-                    "hash": "149cc4603782ea25fb1854a0d729b2232f2359d2f25c26937efca13c34abc114",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_close.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_close.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_damage.png",
                     "size": 3461,
-                    "hash": "c63a6e0bea259916dd72d3e1506a1e3a52963eae471d9c291e845aff1ab0770b",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_damage.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_damage.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_fire.png",
                     "size": 3025,
-                    "hash": "6d4d1825fe0d7ae9bd8adeae944f28f0bad3bcaaec0362b69b89b89d621dae07",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_fire.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_fire.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_forge.png",
                     "size": 2296,
-                    "hash": "1a4a8fe2bb09139a3ca66be1e8729518d87d9617325a4e5dc47e309857689bfe",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_forge.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_forge.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_gums.png",
                     "size": 2963,
-                    "hash": "0681738e510a9f21846c0c40aab1367957c09082c3cb461ec0c76a0737526126",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_gums.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_gums.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_gun.png",
                     "size": 1521,
-                    "hash": "338e93dad105d254f1896ab0642fd7939d94a32584c0838c8f6de5e9a87202c6",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_gun.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_gun.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_money.png",
                     "size": 2252,
-                    "hash": "9aa7d0f4e103ce1ebf7b44e323932ac5a5b49c84e5e8719fab923984c5c20d9d",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_money.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_money.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_oldschool.png",
                     "size": 3247,
-                    "hash": "8079f799318423bde0cc207b115e10cf6f2f70d2bb33be570545272668df04e4",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_oldschool.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_oldschool.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_op.png",
                     "size": 2342,
-                    "hash": "424488f7a5621cf80b4fca95500e0158b39e143ff036f9c1d394128782526960",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_op.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_op.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_perks.png",
                     "size": 1635,
-                    "hash": "70eabffdb59a2ea2eced09c96fcf3f6f602fcecbb671a3fef226ea5a98941b64",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_perks.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_perks.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_player.png",
                     "size": 2506,
-                    "hash": "acb44d35e89264415e7a9a6597e648b38c9b5c329f874c7f0b7e0596db7e9127",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_player.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_player.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_powerups.png",
                     "size": 1860,
-                    "hash": "2ee26f385da12391d838275c823255cd0913174f216b49c6e7cdaca79d2a20e1",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_powerups.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_powerups.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_rounds.png",
                     "size": 1496,
-                    "hash": "52268cb32829e175dfc55ab7e336852fe58d3ae9c4eb6ae394217e8b9e37e9a2",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_rounds.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_rounds.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_settings.png",
                     "size": 3472,
-                    "hash": "d681956e158eb8ccc5ab71b681dfb71dc3c469884a988984d6974d5846e2dcbb",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_settings.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_settings.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_teleport.png",
                     "size": 3071,
-                    "hash": "ee52d774feb80f524d6b160f78ef038abf1a9ced3e17cc68fd01fd201f023af6",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_teleport.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_teleport.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_upgrade.png",
                     "size": 1146,
-                    "hash": "64d8bd1fe2e97e0783fcb74975aa22f1ab7158c61d38c498f3f84eca5f3a11d8",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_upgrade.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_upgrade.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_wonder.png",
                     "size": 2281,
-                    "hash": "9214ff9e307da2091018e984ce5bca25000de645db6fdfa95ac4e4b295541fa9",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_wonder.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_wonder.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_world.png",
                     "size": 3840,
-                    "hash": "bfee6eb047a056973ea4bc3e3024451a1715b45f2450ad44eb499f26ecf3c571",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_world.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_world.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_i_zombies.png",
                     "size": 2961,
-                    "hash": "c74b6ecce03e302be9becbabf91095a4ec16d24a8431f83477629f7d08653f7a",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_i_zombies.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_i_zombies.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_knob.png",
                     "size": 1147,
-                    "hash": "df07eea77c62ff0782d9d2709d8cdcbc32332739e6898a5691ec70dcebbb4a9d",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_knob.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_knob.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_pill.png",
                     "size": 1219,
-                    "hash": "49bee39fab1eb9b662cf50f0c77a6f1b8f4736ee8217c0822ca30e82eefd1973",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_pill.png"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_pill.png"
                     ]
                 },
                 {
                     "name": "images/lsmenu_switch.png",
                     "size": 1301,
-                    "hash": "06c79fb52ef2e76f943942277770acb00088aab705cf2e7648ae004cf7e31d8c",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/lsmenu_switch.png"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_menu_post.lua",
-                    "size": 36934,
-                    "hash": "b4fad118e07ceb75d1ea1ff6dd906950495e99055ce3bba3c33ce1eefc0387a7",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_menu_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_firefly_post.lua",
-                    "size": 703,
-                    "hash": "d73bfb40da36a5e4329fa76d9c6e0b567bc39dc259945b10b11af2607d0d59be",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_firefly_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_hornet_post.lua",
-                    "size": 549,
-                    "hash": "11eac33d903ffa102af7b1b312087c71a5bd955c53b2aadd3805d0fc0f35a8fc",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_hornet_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_locust_post.lua",
-                    "size": 883,
-                    "hash": "63e338818acb232f9dc8bad7a2f682fc4b76427a76d83d4054d98df3591d73ea",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_locust_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_mantis_post.lua",
-                    "size": 565,
-                    "hash": "11935c236202cc6095d35f8271d4d8ed0fe11f0d053bec130ef5a9932828f50f",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_mantis_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_ruby_post.lua",
-                    "size": 691,
-                    "hash": "b92c032523f616f4c4c2120eb7980f673069cc81a58db21ae2e429a8c6f37f3c",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_ruby_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_split_zm_sat_scarab_post.lua",
-                    "size": 664,
-                    "hash": "7bc96221051cebb792b27197cea0a4da12bf4261c3cf4868bcb61f14b72a4eda",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_split_zm_sat_scarab_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/livesplit_splitter_post.lua",
-                    "size": 39325,
-                    "hash": "7c127a1f48da0e0765654ccc9dad4f14cfe468bb4b0f3d6e07843aaba47b31e7",
-                    "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_splitter_post.lua"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/lsmenu_switch.png"
                     ]
                 },
                 {
                     "name": "scripts/livesplit_astra.gsc",
                     "size": 24195,
-                    "hash": "3406485d89f24cd38a33cbb414255aea831624bfaf501bee7a2947727237ae8e",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_astra.gsc"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_astra.gsc"
                     ]
                 },
                 {
                     "name": "scripts/livesplit_glocke.gsc",
                     "size": 6124,
-                    "hash": "7c1271b4cef74c404541e530af5c729f4cebae9f8a750aa085f55fc0f8f7e9cc",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_glocke.gsc"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_glocke.gsc"
                     ]
                 },
                 {
                     "name": "scripts/livesplit_speedrun.gsc",
-                    "size": 81365,
-                    "hash": "af4e2aa5d7674130e07c8340fd156bb742868271d4cf397f10dbf6fc5cb0455e",
+                    "size": 90816,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_speedrun.gsc"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_speedrun.gsc"
                     ]
                 },
                 {
                     "name": "scripts/livesplit_totenreich.gsc",
                     "size": 17943,
-                    "hash": "d5d2926d76a9a92b7b3d70c5b0477e99cf403b5ae25030085398b734365b4088",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.5-alpha/livesplit_totenreich.gsc"
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_totenreich.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/livesplit_ashes.gsc",
+                    "size": 17907,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_ashes.gsc"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_menu_post.lua",
+                    "size": 38580,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_firefly_post.lua",
+                    "size": 703,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_firefly_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_hornet_post.lua",
+                    "size": 549,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_hornet_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_locust_post.lua",
+                    "size": 883,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_locust_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_mantis_post.lua",
+                    "size": 565,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_mantis_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_ruby_post.lua",
+                    "size": 691,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_ruby_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_scarab_post.lua",
+                    "size": 664,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_scarab_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_splitter_post.lua",
+                    "size": 39495,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_splitter_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/livesplit_split_zm_sat_scarab_br_post.lua",
+                    "size": 566,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/Fuzion28/livesplit-bo7/releases/download/v1.0.6-alpha/livesplit_split_zm_sat_scarab_br_post.lua"
                     ]
                 }
             ]
