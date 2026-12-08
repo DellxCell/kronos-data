@@ -16479,6 +16479,369 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "vega_menu",
+            "type": "ui",
+            "name": "Vega Menu",
+            "author": "Gauty",
+            "version": "1.0",
+            "description": "The Vega mod lets you fully customize the pregame menus by moving widgets, adding custom backgrounds, enabling or disabling widgets, and resizing them. You can also edit the layout of in-game HUDs and use quality-of-life enhancements inspired by the All Around Enhancement mod for BO3, including dropping points, refunding perks, a bank and weapon locker system, cut MP killstreaks and much more. Vega also supports presets released as separate mods that depend on it as a base, allowing much more in-depth menu changes such as a BO2 overhaul. If you discover any bugs or have any feedback feel free to contact me in the Kronos Discord or on Twitter/X @Gauty40",
+            "image": "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 774,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/mod.json"
+                    ]
+                },
+                {
+                    "name": "lua/bo7_menu_backgrounds_post.lua",
+                    "size": 692,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_menu_backgrounds_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/bo7_vega_presets_post.lua",
+                    "size": 4366,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_vega_presets_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/bo7_zm_map_select_post.lua",
+                    "size": 24222,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_zm_map_select_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/bo7_zm_menu_background_post.lua",
+                    "size": 223119,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/bo7_zm_menu_background_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_coop_hud_post.lua",
+                    "size": 3975,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_coop_hud_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_enhancements_post.lua",
+                    "size": 147118,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_enhancements_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_hud_editor_post.lua",
+                    "size": 110412,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_hud_editor_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/vega_mods_menu_post.lua",
+                    "size": 22384,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_mods_menu_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_one_window_post.lua",
+                    "size": 14414,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_one_window.gsc",
+                    "size": 65966,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_one_window_arena.gsc",
+                    "size": 2734,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_one_window_arena.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_rampage_toggle.gsc",
+                    "size": 3612,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_rampage_toggle.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_vega_enhancements.gsc",
+                    "size": 132791,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_enhancements.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_vega_mutations.gsc",
+                    "size": 11758,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_mutations.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_vega_storage.gsc",
+                    "size": 14639,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/zm_vega_storage.gsc"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_lyra_0001.png",
+                    "size": 3175546,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_lyra_0001.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_micha_0001.png",
+                    "size": 4160645,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_micha_0001.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_mushroom_0001.png",
+                    "size": 6328755,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_mushroom_0001.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_bg_wesley_0001.png",
+                    "size": 5062180,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_bg_wesley_0001.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_map_kronos_zombies.png",
+                    "size": 467878,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_map_kronos_zombies.png"
+                    ]
+                },
+                {
+                    "name": "images/gcp_solid_white.png",
+                    "size": 126,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/gcp_solid_white.png"
+                    ]
+                },
+                {
+                    "name": "images/mcbutton.png",
+                    "size": 26746,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/mcbutton.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_bo1_map_select_black.png",
+                    "size": 397673,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_bo1_map_select_black.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_bo1_map_select_blue.png",
+                    "size": 873099,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_bo1_map_select_blue.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_btn_fade_both.png",
+                    "size": 171,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_btn_fade_both.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_btn_fade_right.png",
+                    "size": 164,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_btn_fade_right.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_peeksfm_border.png",
+                    "size": 41556,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_peeksfm_border.png"
+                    ]
+                },
+                {
+                    "name": "images/vega_ultra_rarity.png",
+                    "size": 4641,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/vega_ultra_rarity.png"
+                    ]
+                },
+                {
+                    "name": "audio/hash_82df3fea435193f8.ogg",
+                    "size": 4113586,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_82df3fea435193f8.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_8b251753b52cb709.ogg",
+                    "size": 4048553,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_8b251753b52cb709.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_a125769e83403bce.ogg",
+                    "size": 5044975,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a125769e83403bce.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_a7164e4178e8ded3.ogg",
+                    "size": 3994236,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a7164e4178e8ded3.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_a94614dba5f1e323.ogg",
+                    "size": 3825440,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_a94614dba5f1e323.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_aecacca9ad913617.ogg",
+                    "size": 5900115,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_aecacca9ad913617.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_b4564ff9d10ef996.ogg",
+                    "size": 4730742,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_b4564ff9d10ef996.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_bbc6f0cdd67a0cdd.ogg",
+                    "size": 4665877,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_bbc6f0cdd67a0cdd.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_c62185f5db3bc23b.ogg",
+                    "size": 3932551,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_c62185f5db3bc23b.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_d45f2b21785ec9bb.ogg",
+                    "size": 4085117,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_d45f2b21785ec9bb.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_d5a83e1da165bfca.ogg",
+                    "size": 3478207,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_d5a83e1da165bfca.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_e537dba0cb15e5c8.ogg",
+                    "size": 3926830,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_e537dba0cb15e5c8.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_e625b4b04b2e3b98.ogg",
+                    "size": 4319803,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_e625b4b04b2e3b98.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_ed8baeaed7dcab32.ogg",
+                    "size": 4253242,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_ed8baeaed7dcab32.ogg"
+                    ]
+                },
+                {
+                    "name": "audio/hash_edb725b259cc6284.ogg",
+                    "size": 2877266,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/gauty40/Vega-Menu/releases/download/v1.0/hash_edb725b259cc6284.ogg"
+                    ]
+                }
+            ]
         }
     ]
 }
