@@ -17759,6 +17759,425 @@
                     ]
                 }
             ]
+        },
+        {
+            "id": "gesture_wheel",
+            "type": "script",
+            "name": "Gesture Wheel",
+            "author": "John Locke",
+            "version": "2",
+            "description": "46 first-person hand gestures on a wheel in Zombies and Multiplayer. Hold D-pad Right (or your GobbleGum / scorestreak wheel key), point with a stick, the mouse or WASD, and let go to play. A quick tap still uses GobbleGums or your scorestreak.",
+            "image": "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/preview.png",
+            "files": [
+                {
+                    "name": "mod.json",
+                    "size": 368,
+                    "hash": "bfe050e526a59a1a287006d30ab7d28abb8c211239c4db6e4270fc231780d50c",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/mod.json"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i00.png",
+                    "size": 5231,
+                    "hash": "9c3ae1dc2606b164fae262c3bdc2b515ecfec89d85a5e47575b6910fbf7e4388",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i00.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i01.png",
+                    "size": 5521,
+                    "hash": "e8a841ba1367785cb5c38af725f8b23e54384941f305111f1f443bbdb64932b4",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i01.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i02.png",
+                    "size": 5172,
+                    "hash": "667de11165265c7b0a6b9b0d4090e7a5668e1f084c9010ec8f9cd6499bd89840",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i02.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i03.png",
+                    "size": 4296,
+                    "hash": "fb7c232ec510d3dd0ea0aef7cc7dd2f50f8b1d24a068ccf04aae8ea1a99ae567",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i03.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i04.png",
+                    "size": 5304,
+                    "hash": "85a40160bc845758184594cfdbb519698a9fc9e61cbf5d62597602f0dc4d4077",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i04.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i05.png",
+                    "size": 4262,
+                    "hash": "82a893ded64d58c0ccd30d893f3a23e659117384ca32d304038f4f136d5934d9",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i05.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i06.png",
+                    "size": 5450,
+                    "hash": "eb73e9419b96b80d140b3c6781f4a7375c5f4d11f9420ed67ce58084fe1d62fb",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i06.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i07.png",
+                    "size": 5334,
+                    "hash": "6bae3b0e926df15e14320114a0f9a206e20461afb488f02135de2cd2357549eb",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i07.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i08.png",
+                    "size": 4901,
+                    "hash": "2bccdd2bbfdfcbb513e963e1c38c8f2aa25bdf08fa4acb0fa516349bd78d4321",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i08.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i09.png",
+                    "size": 4713,
+                    "hash": "c27671e9c2c045cce62010b0cc0c63bcad1fe8928cc3ccd79ee7d1a67d965af8",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i09.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i10.png",
+                    "size": 6189,
+                    "hash": "5dfa4e1559577825622989b354c7edd21fcd53def134f42bc20d28aa24db022e",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i10.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i11.png",
+                    "size": 5576,
+                    "hash": "938e7511b08711e1623c2d597adf343053446db3cff6e388e78f397289cfbdc2",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i11.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i12.png",
+                    "size": 6848,
+                    "hash": "45d50b8f0490887fd3e558704be9e1b3bce38ce0523313617bf5435fea82ce94",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i12.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i13.png",
+                    "size": 3586,
+                    "hash": "ca31b959889ac7af1f1cf897af0afe9dd2765fbcae014d943d5fa05c1ce7ad92",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i13.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i14.png",
+                    "size": 6027,
+                    "hash": "6f3f565cac8b0925af800539d05ab22f8aaaeb8e31fffd3aa20b34d3d5a8b9b1",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i14.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i15.png",
+                    "size": 4765,
+                    "hash": "6a3923d4c836d5a7e76f9ed889267aa5fdb97e372493b04ca38e2422cd7d157a",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i15.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i16.png",
+                    "size": 7363,
+                    "hash": "e7004d1de2746353592dbc2b27dbf84d30e959bb67206cbfd2eb96990a45f6d5",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i16.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i17.png",
+                    "size": 7260,
+                    "hash": "7091ec702f9b8de9b7611dd452dc6858d6306dd41b6fa79ea913b52ec3a3328e",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i17.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i18.png",
+                    "size": 7457,
+                    "hash": "30669604f3b4209ea842c7ce3025a55132d412f0453cda7a6ea499052df2b8a0",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i18.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i19.png",
+                    "size": 7509,
+                    "hash": "5ed590bbe02ed7fe3f4692df84100264ca794a2fd12159c51c18a0a53ca3a8b6",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i19.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i20.png",
+                    "size": 7412,
+                    "hash": "bcccf1c19ceda5f0c8c016b2ce41667301a8757046892d204b6babed33df7600",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i20.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i21.png",
+                    "size": 7452,
+                    "hash": "de5f8dfc50cf8b147e432d63b0cf5fca4ee40c1457638e8e22bc2d7ed052d459",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i21.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i22.png",
+                    "size": 7485,
+                    "hash": "cbe3cc9c735685914978c97eb5dd42338008abcfb7ad18c9c103f1a32ca37713",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i22.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i23.png",
+                    "size": 7405,
+                    "hash": "7f173b75c78d71d8842bc274821fe21f94f144e166bcbedf83427bbde1c92484",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i23.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i24.png",
+                    "size": 7536,
+                    "hash": "bea984903bd75dc6932aba34ee064e0bdf138df7cb896a90cb5947d3b1a03f17",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i24.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i25.png",
+                    "size": 7480,
+                    "hash": "55f83c66fe2d4ff89c6d47b1ca0935697f4d959095d6b8c2acf68e51d3537d49",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i25.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i26.png",
+                    "size": 7248,
+                    "hash": "707d13c88fc024a9e3c29b5be87b44a3eb634b58024da195184f3cdfc3f545b0",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i26.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i27.png",
+                    "size": 6979,
+                    "hash": "b4998ea6f017b8d0d0e8f4ef90aaef6dd0f266488822cf2ecd22fb7b9755b063",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i27.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i28.png",
+                    "size": 7327,
+                    "hash": "3561913a6ecf59d6c8eea9e1169fa333aaae975656286982d572f6ad73575b60",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i28.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i29.png",
+                    "size": 7396,
+                    "hash": "eacd4f787e19848b926073676006f45f4c6bd26ece3b002de50c292866161174",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i29.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i30.png",
+                    "size": 7306,
+                    "hash": "d9cc17f6db927055c612bad991d69fd94f390a1117239734abe2ba20ee3b5c93",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i30.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i31.png",
+                    "size": 7332,
+                    "hash": "21495993f3901da96a6a549bf15af0644ee3e7fd1f6d06f1c6329754a0504c55",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i31.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i32.png",
+                    "size": 7365,
+                    "hash": "5bace3fca4425d9b4ee2a78d0f7d65c554847570963f267921b52be2fe699167",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i32.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i33.png",
+                    "size": 7444,
+                    "hash": "75429fcdcbaba13c2826106e353d1297bd94fca8271e4ad6f225b77b5c9ad515",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i33.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i34.png",
+                    "size": 7364,
+                    "hash": "71206e216fad964a46d3f98cfc392063410d1acd66eaf03ba98c59bbfc10e34e",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i34.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i35.png",
+                    "size": 7612,
+                    "hash": "c2bc42ce41379742c31998fa76cd94fb35540ddb0f7e37538bdbc7d8a3abc47c",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i35.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i36.png",
+                    "size": 7523,
+                    "hash": "c29e35fbdb22cf210091ce897ce3f59e3575836926c8461f0e124ef2b11761bc",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i36.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i37.png",
+                    "size": 6604,
+                    "hash": "5c1617aba0435c20b697cb5f8da5e235559feda2f6b5db107ce4514f69c45b54",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i37.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i38.png",
+                    "size": 6840,
+                    "hash": "23c65deb2bf57054da7497ca44060ef2e814dee7cecfbf7adfc49ed0485bd9e3",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i38.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i39.png",
+                    "size": 6382,
+                    "hash": "564871ca1d99a250340f0d7296037fd56abdee3a2e914f9b417629572f17eeea",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i39.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i40.png",
+                    "size": 6595,
+                    "hash": "16d597d8ec5f86564dddaa3dd27d824fc955367b02c86d9626c5619405e76be2",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i40.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i41.png",
+                    "size": 6656,
+                    "hash": "490783c342b2de489207edbc0f5b32fce691f0854e75f282e31c3d84ead4ae23",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i41.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i42.png",
+                    "size": 5201,
+                    "hash": "11b6b4026fed0fa061f951a850ccfc1cac07f69c2ddc9cf0023fd67c87a7c775",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i42.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i43.png",
+                    "size": 5511,
+                    "hash": "fc1c9f255307f1a85ee1fcb1dd38e91985d5d691d7e8142ffbf36da4e7f46101",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i43.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i44.png",
+                    "size": 6175,
+                    "hash": "bdca032f5a2c75b422dc19631aa5ecebbc804ea28cd67c13accff8123998e276",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i44.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_i45.png",
+                    "size": 6501,
+                    "hash": "bcd0034281e092c2b9bcc20257c551383378dc40e825f605ed3f2868dfd2a45f",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_i45.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_ring.png",
+                    "size": 283203,
+                    "hash": "ef06dc473d1722bc391722d442e3272a606d10500a407ea9a9c02a6f0eac3975",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_ring.png"
+                    ]
+                },
+                {
+                    "name": "images/kgw_wedge.png",
+                    "size": 64856,
+                    "hash": "97b149133b03f257980dff8e6d4851e6c45a289aeb2726d28ac818c4e9ea31a1",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/kgw_wedge.png"
+                    ]
+                },
+                {
+                    "name": "lua/zz_gesture_wheel_post.lua",
+                    "size": 40132,
+                    "hash": "31136dca105bce574cfca4cc4beb2853fa58a2cfb9c36bdc7dced7972d194f21",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/zz_gesture_wheel_post.lua"
+                    ]
+                },
+                {
+                    "name": "scripts/k_gesture_wheel.gsc",
+                    "size": 5357,
+                    "hash": "b0202ec5f8dafbe5bbd8b83d9d547f8d196ae23fc3ea5b15daa4bb64cbc23890",
+                    "urls": [
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/k_gesture_wheel.gsc"
+                    ]
+                }
+            ]
         }
     ]
 }
