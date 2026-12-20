@@ -17765,16 +17765,16 @@
             "type": "script",
             "name": "Gesture Wheel",
             "author": "John Locke",
-            "version": "1",
-            "description": "46 first-person hand gestures on a wheel in Zombies. Hold D-pad Right (or your GobbleGum key), point with a stick, the mouse or WASD, and let go to play. A quick tap still uses GobbleGums.",
-            "image": "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/preview.png",
+            "version": "2",
+            "description": "46 first-person hand gestures on a wheel in Zombies and Multiplayer. Hold D-pad Right (or your GobbleGum / scorestreak wheel key), point with a stick, the mouse or WASD, and let go to play. A quick tap still uses GobbleGums or your scorestreak.",
+            "image": "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/preview.png",
             "files": [
                 {
                     "name": "mod.json",
-                    "size": 312,
+                    "size": 368,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/mod.json"
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/mod.json"
                     ]
                 },
                 {
@@ -18163,10 +18163,10 @@
                 },
                 {
                     "name": "lua/zz_gesture_wheel_post.lua",
-                    "size": 33531,
+                    "size": 40132,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/zz_gesture_wheel_post.lua"
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/zz_gesture_wheel_post.lua"
                     ]
                 },
                 {
@@ -18174,7 +18174,7 @@
                     "size": 5357,
                     "hash": "",
                     "urls": [
-                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v1/k_gesture_wheel.gsc"
+                        "https://github.com/Johnlocke19566/gesture-wheel/releases/download/v2/k_gesture_wheel.gsc"
                     ]
                 }
             ]
