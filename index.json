@@ -17403,147 +17403,232 @@
             "type": "script",
             "name": "Pre-Nuked",
             "author": "DellxCell",
-            "version": "1.0",
-            "description": "Survival in the intact neighborhood of Paradox Junction, before the blast, in Survival and Cursed Survival. Install Pre-Nuked Save Identity with it for Save & Quit.",
-            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
+            "version": "1.1",
+            "description": "Survive in the intact neighborhood of Paradox Junction in Survival, Cursed Survival, or Mister Peeks Mayhem. Includes Save & Quit.",
+            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/preview.png",
             "files": [
                 {
-                    "name": "images/pre_nuked_card.png",
-                    "size": 682395,
-                    "hash": "c3783fac1e0b4a9c5a26856d9089f867a1cfaf20c0b63b3530fd897e86dfb7d3",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_card.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_intro_01.png",
-                    "size": 6757516,
-                    "hash": "609aecfcbcd7503004d74e49e42430e65e101f280dfb0c30af10060e82456f6f",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_01.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_intro_02.png",
-                    "size": 7659954,
-                    "hash": "d82e72c4539bd35699a2a1cfe74d6c7efb7cc3f56f44bfa448ebf8a4b52ca390",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_02.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_intro_03.png",
-                    "size": 5819523,
-                    "hash": "d6c8fea5d1c01d48bfc0cf4c679ab51aaf7bed9888cd239b46ed61bedd9038fc",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_03.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_intro_04.png",
-                    "size": 7707211,
-                    "hash": "3aa598d047c4bc8636f20f406197e416d004a8e712f6f3f76dcf4b842f8849c0",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_intro_04.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_objective_left.png",
-                    "size": 1557588,
-                    "hash": "2bd93612d10cd3b8f1d4a6625b13e2b3f4ecbaae67dd3eb690f7cdad5e116d96",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_left.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_objective_middle.png",
-                    "size": 1683617,
-                    "hash": "bec14eb79add8840ad12d96305cb0c40089fa7461d42babc06cdda1037103526",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_middle.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_objective_right.png",
-                    "size": 1602772,
-                    "hash": "9d5023fb0c167160e823ce4fee32ce011808fe1dad61014efd1ca3e0b3c3bc63",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_objective_right.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_save_preview.png",
-                    "size": 454649,
-                    "hash": "d5150e961f54ec078921a05984460dc1369dea937720beeb378bed5822a3a056",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_preview.png"
-                    ]
-                },
-                {
-                    "name": "images/pre_nuked_save_row.png",
-                    "size": 107228,
-                    "hash": "7e729c7a87c0569352a9d82117febb9f3e7eae870d8bcccac14dba93e638dd42",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_save_row.png"
-                    ]
-                },
-                {
-                    "name": "lua/zm_pre_nuked_intro_post.lua",
-                    "size": 18480,
-                    "hash": "353b6ab73adc34bcd7b1cfd3cc301ea7acace715347d4ce3e6cb17ea0d337e97",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_intro_post.lua"
-                    ]
-                },
-                {
-                    "name": "lua/zm_pre_nuked_post.lua",
-                    "size": 49065,
-                    "hash": "07d11f5445c1c38870668a3895f581eedc84ca660f74274ccbbae448d6a72b7a",
-                    "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_post.lua"
-                    ]
-                },
-                {
                     "name": "mod.json",
-                    "size": 235,
-                    "hash": "e603807cd26d16e7c706e4f0907ceeb181a5a33cd30aa04aaa8d9f31534d097c",
+                    "size": 230,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/mod.json"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_manifest.json"
                     ]
                 },
                 {
                     "name": "scripts/zm_pre_nuked.gsc",
-                    "size": 67809,
-                    "hash": "2394ef6e39dd8dab41b2e2f323705ed1aefa7d9429bd0ea285d7a8f0b1980c55",
+                    "size": 86218,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked.gsc"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/zm_pre_nuked.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_pre_nuked_table.gsc",
                     "size": 2953,
-                    "hash": "d2a359daea31de18abcdb51794cde9cc304812bca6d496cbb029ace851aaea06",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/zm_pre_nuked_table.gsc"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/zm_pre_nuked_table.gsc"
                     ]
-                }
-            ]
-        },
-        {
-            "id": "pre_nuked_stock_save",
-            "type": "script",
-            "name": "Pre-Nuked Save Identity",
-            "author": "DellxCell",
-            "version": "1",
-            "description": "Companion to Pre-Nuked, needed for Save & Quit. Pre-Nuked switches it on and off by itself, so leave it as it is.",
-            "image": "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/preview.jpg",
-            "files": [
+                },
                 {
-                    "name": "mod.json",
-                    "size": 190,
-                    "hash": "7f1f53dd7b1fa5ec1e3a356f58431fde49a16c9e47440bf012c35e81502ead97",
+                    "name": "lua/zm_pre_nuked_intro_post.lua",
+                    "size": 28272,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.0/pre_nuked_stock_save_mod.json"
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/zm_pre_nuked_intro_post.lua"
+                    ]
+                },
+                {
+                    "name": "lua/zm_pre_nuked_post.lua",
+                    "size": 50747,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/zm_pre_nuked_post.lua"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_card.png",
+                    "size": 682395,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_card.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_01.png",
+                    "size": 9885476,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_01.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_02.png",
+                    "size": 13294235,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_02.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_03.png",
+                    "size": 13541261,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_03.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_04.png",
+                    "size": 13671007,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_04.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_05.png",
+                    "size": 13566409,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_05.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_06.png",
+                    "size": 13536697,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_06.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_07.png",
+                    "size": 13429842,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_07.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_08.png",
+                    "size": 13449488,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_08.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_09.png",
+                    "size": 13404527,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_09.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_10.png",
+                    "size": 13382864,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_10.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_11.png",
+                    "size": 13126173,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_11.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_cloud_outro_12.png",
+                    "size": 8906088,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_cloud_outro_12.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_exfil_results.png",
+                    "size": 580439,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_exfil_results.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_01.png",
+                    "size": 6757516,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_intro_01.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_02.png",
+                    "size": 7659954,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_intro_02.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_03.png",
+                    "size": 5819523,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_intro_03.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_intro_04.png",
+                    "size": 7707211,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_intro_04.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_left.png",
+                    "size": 1557588,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_objective_left.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_middle.png",
+                    "size": 1683617,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_objective_middle.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_objective_right.png",
+                    "size": 1602772,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_objective_right.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_save_preview.png",
+                    "size": 454649,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_save_preview.png"
+                    ]
+                },
+                {
+                    "name": "images/pre_nuked_save_row.png",
+                    "size": 107228,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Pre-Nuked/releases/download/v1.1/pre_nuked_save_row.png"
                     ]
                 }
             ]
