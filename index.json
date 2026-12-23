@@ -17658,104 +17658,120 @@
             "type": "script",
             "name": "Nuketown",
             "author": "DellxCell",
-            "version": "1.2",
+            "version": "1.3",
             "description": "Adds Nuketown to Survival and Cursed Survival, including Mr. Peeks Mayhem through relic selection. Trinity Ave is sealed by the truck. All 14 individual perk machines, the Arsenal and Pack-a-Punch drop onto separate random spots. Wunderfizz is disabled. The wooden past-timeline Mystery Box stands at each Nuketown Box spot. Drop HUD and GobbleGums switch on the Confirm Loadout screen.",
-            "image": "https://github.com/DellxCell/Nuketown/releases/download/v1.2/preview.jpg",
+            "image": "https://github.com/DellxCell/Nuketown/releases/download/v1.3/preview.jpg",
             "files": [
+                {
+                    "name": "mod.json",
+                    "size": 485,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/mod.json"
+                    ]
+                },
                 {
                     "name": "images/nd_stopwatch_face.png",
                     "size": 395009,
-                    "hash": "addd8c313e1dbd8817b96784fb4a0f2df19fc1976a326bb49a9eb5b941a2b2b4",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_face.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_face.png"
                     ]
                 },
                 {
                     "name": "images/nd_stopwatch_glass.png",
                     "size": 261100,
-                    "hash": "deb671a8791d340bef3808d6da182c70e4fcd8ac8854e82bc9e8781689788847",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_glass.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_glass.png"
                     ]
                 },
                 {
                     "name": "images/nd_stopwatch_needle.png",
                     "size": 13716,
-                    "hash": "63ced26d7465d84ff37b2eb5f3690865bb55b355930f9584fcfa469db732b7f8",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nd_stopwatch_needle.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nd_stopwatch_needle.png"
                     ]
                 },
                 {
                     "name": "images/nt_loading_screen.png",
                     "size": 10897732,
-                    "hash": "b962dc95d1a3abc881d66de9e79284df092b8434a72805445428f3cc689b43df",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_loading_screen.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_loading_screen.png"
                     ]
                 },
                 {
                     "name": "images/nt_objective_left.png",
                     "size": 1669141,
-                    "hash": "8b62f882adcf40acb0b641db98658cba72d9ba5edfdad925502d006eaf128360",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_left.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_left.png"
                     ]
                 },
                 {
                     "name": "images/nt_objective_middle.png",
                     "size": 1813910,
-                    "hash": "4645f63ee8987cc70aef2214ea505f38615ea43959c530c5b804a083d967f438",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_middle.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_middle.png"
                     ]
                 },
                 {
                     "name": "images/nt_objective_right.png",
                     "size": 1379921,
-                    "hash": "3ba3741f010e833bb7b61552796f211ea1e668df8d7a04118f8bda0e7b0a4751",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/nt_objective_right.png"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/nt_objective_right.png"
                     ]
                 },
                 {
                     "name": "lua/zm_nuked_drops_fade_post.lua",
                     "size": 56831,
-                    "hash": "069ac90405e6c209183e69bc55121e85c30747b28bae9567b030cbe65096f8ab",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_fade_post.lua"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_fade_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_nuked_drops_nuketown_post.lua",
-                    "size": 78021,
-                    "hash": "5b96cf5d19b8d15ee7e165bb1c6156cb4d61cd78fc9a5d61b1ff0ea46f78a019",
+                    "size": 86528,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_nuketown_post.lua"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_nuketown_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_nuked_drops_options_post.lua",
                     "size": 2355,
-                    "hash": "cfeebc32db89fc49d242f89f93983cef22dde4555a16c054105c8b05f6db0355",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops_options_post.lua"
-                    ]
-                },
-                {
-                    "name": "mod.json",
-                    "size": 485,
-                    "hash": "1d8b2a883ac9ca8a0c411dba92abdc2ea56bf907b07fd5a34d8b1636fa80b874",
-                    "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/mod.json"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_options_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_nuked_drops.gsc",
                     "size": 126439,
-                    "hash": "9f2c3338b84fd2b3563137069c690b4bcee26529b2e49ae826e3c32ccfff2e7e",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Nuketown/releases/download/v1.2/zm_nuked_drops.gsc"
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_nuked_drops_cursed.gsc",
+                    "size": 1610,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_cursed.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_nuked_drops_save.gsc",
+                    "size": 9796,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Nuketown/releases/download/v1.3/zm_nuked_drops_save.gsc"
                     ]
                 }
             ]
