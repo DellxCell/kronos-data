@@ -5334,104 +5334,120 @@
             "type": "script",
             "name": "Blackwater Lake",
             "author": "DellxCell",
-            "version": "1.0",
-            "description": "Survival at the lake, cabin and cliffs of Ashes of the Damned. Appears in Zombies > Survival and Cursed Survival.",
-            "image": "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/preview.jpg",
+            "version": "1.1",
+            "description": "Survival at the lake, cabin and cliffs of Ashes of the Damned. Appears in Zombies > Survival and Cursed Survival, with solo Save & Quit.",
+            "image": "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/preview.jpg",
             "files": [
                 {
                     "name": "images/blackwater_intro_01.png",
                     "size": 8601955,
-                    "hash": "0d6873ce1135f4f1712e84c8e7246dbd4c34db9ac1214ce2a4fa53dd48b04ae9",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_01.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_01.png"
                     ]
                 },
                 {
                     "name": "images/blackwater_intro_02.png",
                     "size": 8754692,
-                    "hash": "2ec874a99599229272b7b43c175fd256bb5a53a21e8e665dd2d1124b7c4d80ae",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_02.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_02.png"
                     ]
                 },
                 {
                     "name": "images/blackwater_intro_03.png",
                     "size": 8344105,
-                    "hash": "1c35e75769952a20f622c52a35544614899eaae4f0e46b353b983ec87975211f",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_03.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_03.png"
                     ]
                 },
                 {
                     "name": "images/blackwater_intro_04.png",
                     "size": 8698528,
-                    "hash": "1c6fbe0d5db2fc4c66608909ea355d7745567b292535a95dbc4817577c112cce",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_04.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_04.png"
                     ]
                 },
                 {
                     "name": "images/blackwater_intro_05.png",
                     "size": 8948055,
-                    "hash": "58a70070f25dcf394c8b7f4163a9b7e4973e2059c885672f84f56b7abedc1e16",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_05.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_05.png"
                     ]
                 },
                 {
                     "name": "images/blackwater_lake_save.png",
                     "size": 1890717,
-                    "hash": "67800a7533169f2898d780620c2e0ad72edf1371a29c61346d620bf033824cc0",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_lake_save.png"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_lake_save.png"
+                    ]
+                },
+                {
+                    "name": "images/blackwater_lake_save_tile.png",
+                    "size": 916623,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_lake_save_tile.png"
                     ]
                 },
                 {
                     "name": "lua/blackwater_intro_post.lua",
                     "size": 8091,
-                    "hash": "7fa9a4e9e1d2178d1b72348f56616f73b1a48cb7320ea6f85b88e1dd28343882",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/blackwater_intro_post.lua"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/blackwater_intro_post.lua"
                     ]
                 },
                 {
                     "name": "lua/zm_blackwater_lake_post.lua",
-                    "size": 36935,
-                    "hash": "1863b499b27303b3bc56a254a6874b4254bd0972c51de36a6d461c2a12341b59",
+                    "size": 55683,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_post.lua"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_post.lua"
                     ]
                 },
                 {
                     "name": "mod.json",
-                    "size": 219,
-                    "hash": "e0c0981b14968b3ad45253d18deb5248beb8168c144fd5c6d59962174c87246c",
+                    "size": 242,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/mod.json"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/mod.json"
                     ]
                 },
                 {
                     "name": "scripts/zm_blackwater_lake.gsc",
-                    "size": 197021,
-                    "hash": "a92237617d9d81889ce47a8113fd1297d256876ec0f38e6b558011f4c54a7ab3",
+                    "size": 198115,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_blackwater_lake_exfil.gsc",
                     "size": 13014,
-                    "hash": "6d323d0ec46c6a58363a6eafaf0b430cb13c4d8541af02d6d864c3edb06e5874",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_exfil.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_exfil.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_blackwater_lake_mayhem.gsc",
-                    "size": 2208,
-                    "hash": "d2bf57ea6998bd28ea8cf0835669976b33a5158102cf7b09b68ac079592ff1a6",
+                    "size": 4685,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.0/zm_blackwater_lake_mayhem.gsc"
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_mayhem.gsc"
+                    ]
+                },
+                {
+                    "name": "scripts/zm_blackwater_lake_save.gsc",
+                    "size": 10231,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Blackwater-Lake/releases/download/v1.1/zm_blackwater_lake_save.gsc"
                     ]
                 }
             ]
