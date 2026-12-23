@@ -5251,80 +5251,96 @@
             "type": "script",
             "name": "Veytharion's Gauntlet",
             "author": "DellxCell",
-            "version": "1.2.1",
+            "version": "1.3",
             "description": "Survival-style arena in Rex Infernus' copy of the Ashes boss arena. Appears in Zombies > Survival.",
-            "image": "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/preview.jpg",
+            "image": "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/preview.jpg",
             "files": [
+                {
+                    "name": "mod.json",
+                    "size": 216,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/mod.json"
+                    ]
+                },
                 {
                     "name": "images/rex_arena_intro_1.png",
                     "size": 5289624,
-                    "hash": "c5125fae2d254f7ff99bc95c02770af872293b22e9e7c6b32b51fd30246a639f",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_1.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_1.png"
                     ]
                 },
                 {
                     "name": "images/rex_arena_intro_2.png",
                     "size": 6058272,
-                    "hash": "5751ee1b87fe21ecbcf3db13cdb7c7eceb83cca36cb418d7bcfa21f4ef3a182e",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_2.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_2.png"
                     ]
                 },
                 {
                     "name": "images/rex_arena_intro_3.png",
                     "size": 5069467,
-                    "hash": "294ba3a5b16cc7891324d9adb4631c1d8e0a76202fc32053ff2c8cf2c33dbf31",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_3.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_3.png"
                     ]
                 },
                 {
                     "name": "images/rex_arena_intro_4.png",
                     "size": 5265861,
-                    "hash": "a883cd883bb2b7f40defa2ffdeda84a3e9bbc30b3937d9e38ac1c6621cedb748",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_intro_4.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_intro_4.png"
+                    ]
+                },
+                {
+                    "name": "images/rex_arena_save_preview.png",
+                    "size": 366984,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_save_preview.png"
+                    ]
+                },
+                {
+                    "name": "images/rex_arena_save_row.png",
+                    "size": 90523,
+                    "hash": "",
+                    "urls": [
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_save_row.png"
                     ]
                 },
                 {
                     "name": "images/rex_arena_void_talon.png",
                     "size": 13169,
-                    "hash": "a416ad7e816e56489a873ce59991cf457cedcb976dee24b3a318d607133d7bc4",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/rex_arena_void_talon.png"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/rex_arena_void_talon.png"
                     ]
                 },
                 {
                     "name": "lua/zm_rex_arena_post.lua",
-                    "size": 152469,
-                    "hash": "f202a79f0b7317daf638da5c6d6b14e342451cfcbe5629222095240b31b5207b",
+                    "size": 168931,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena_post.lua"
-                    ]
-                },
-                {
-                    "name": "mod.json",
-                    "size": 218,
-                    "hash": "f6548d31951957eab4a965f3c2d6ec68c6ba81304c06c7e60ae5409da28689ee",
-                    "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/mod.json"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena_post.lua"
                     ]
                 },
                 {
                     "name": "scripts/zm_rex_arena.gsc",
-                    "size": 512269,
-                    "hash": "5dbcf015f341dc9ff10193a405d848985dc54ddaa01a702f944cff1c8dd50adc",
+                    "size": 529259,
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena.gsc"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena.gsc"
                     ]
                 },
                 {
                     "name": "scripts/zm_rex_arena_tyr.gsc",
                     "size": 1293,
-                    "hash": "7811dfac7c7d488ff14864d7d7f77ba4bfa7a071c2bbd3cc80608a9025107cf1",
+                    "hash": "",
                     "urls": [
-                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.2.1/zm_rex_arena_tyr.gsc"
+                        "https://github.com/DellxCell/Veytharion-Gauntlet/releases/download/v1.3/zm_rex_arena_tyr.gsc"
                     ]
                 }
             ]
